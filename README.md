@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m a muslim student focused on building strong fundamentals in programming and cybersecurity.<br><br>🛠️ Currently learning:<br>- Python (core concepts, scripting, automation)<br>- Linux fundamentals<br>- Networking & security basics<br><br>🎯 Goals:<br>- Build real projects, not just tutorials<br>- Develop problem-solving skills<br>- Move toward ethical hacking & cybersecurity<br><br>📚 Believer in discipline, consistency, and learning things the right way.<br>
+👋 Hi, I’m a muslim student focused on building strong fundamentals in programming and cybersecurity.<br><br>🛠️ Currently learning:<br>- Python (core concepts, scripting, automation)<br>- Linux fundamentals<br>- Networking & security basics<br><br>🎯 Goals:<br>- Build real projects, not just tutorials<br>- Develop problem-solving skills<br>- Move toward ethical hacking & cybersecurity<br>
 
 
 # 💻 Tech Stack:
