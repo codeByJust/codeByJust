@@ -41,7 +41,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://bacinfo.space">Bac Info</a></h3>
-      <p>A free study site for the Tunisian Baccalauréat (Sciences de l'informatique): 275 past papers across 11 subjects, 199 official corrigés, a theme explorer, a revision radar and a marks calculator — all usable offline.</p>
+      <p>A free study site for the Tunisian Baccalaureate (Sciences de l'informatique): 275 past papers across 11 subjects, 199 official answer keys, a theme explorer, a revision radar and a marks calculator — all usable offline.</p>
       <sub>Vanilla JavaScript · PWA · Cloudflare Workers</sub>
     </td>
     <td width="50%" valign="top">
@@ -53,7 +53,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>📚 <a href="https://github.com/codeByJust/bac-tn-info-exams">bac-tn-info-exams</a></h3>
-      <p>An open Markdown corpus of transcribed Bac papers — maths, algorithmique, physique and BD/STI — with official maths corrigés, made to be dropped into AI study tools such as Gemini and NotebookLM.</p>
+      <p>An open Markdown corpus of transcribed Bac papers — maths, algorithmics, physics and databases (BD/STI) — with official answer keys, made to be dropped into AI study tools such as Gemini and NotebookLM.</p>
       <sub>Markdown · LaTeX · Python</sub>
     </td>
     <td width="50%" valign="top">
