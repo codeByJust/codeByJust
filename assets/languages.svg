@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" fill="none" role="img" aria-labelledby="langs-title langs-desc">
+  <title id="langs-title">Most Used Languages</title>
+  <desc id="langs-desc">JavaScript 52.25%, CSS 13.53%, TypeScript 12.70%, HTML 12.35%, Python 9.06%</desc>
+  <!-- drawn by hand to match the stats card: the public stats service cannot count private repositories -->
+  <rect x="0.5" y="0.5" width="466" height="194" rx="12" fill="#1a1b27"/>
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">
+    <text x="25" y="35" font-size="18" font-weight="600" fill="#70a5fd">Most Used Languages</text>
+    <text x="25" y="71" font-size="13" fill="#38bdae">JavaScript</text>
+    <rect x="120" y="62" width="290" height="8" rx="4" fill="#2e3147"/>
+    <rect x="120" y="62" width="151.5" height="8" rx="4" fill="#f1e05a"/>
+    <text x="442" y="71" font-size="13" font-weight="600" text-anchor="end" fill="#a9b1d6">52.25%</text>
+    <text x="25" y="99" font-size="13" fill="#38bdae">CSS</text>
+    <rect x="120" y="90" width="290" height="8" rx="4" fill="#2e3147"/>
+    <rect x="120" y="90" width="39.2" height="8" rx="4" fill="#9d7cd8"/>
+    <text x="442" y="99" font-size="13" font-weight="600" text-anchor="end" fill="#a9b1d6">13.53%</text>
+    <text x="25" y="127" font-size="13" fill="#38bdae">TypeScript</text>
+    <rect x="120" y="118" width="290" height="8" rx="4" fill="#2e3147"/>
+    <rect x="120" y="118" width="36.8" height="8" rx="4" fill="#4a9fe8"/>
+    <text x="442" y="127" font-size="13" font-weight="600" text-anchor="end" fill="#a9b1d6">12.70%</text>
+    <text x="25" y="155" font-size="13" fill="#38bdae">HTML</text>
+    <rect x="120" y="146" width="290" height="8" rx="4" fill="#2e3147"/>
+    <rect x="120" y="146" width="35.8" height="8" rx="4" fill="#e34c26"/>
+    <text x="442" y="155" font-size="13" font-weight="600" text-anchor="end" fill="#a9b1d6">12.35%</text>
+    <text x="25" y="183" font-size="13" fill="#38bdae">Python</text>
+    <rect x="120" y="174" width="290" height="8" rx="4" fill="#2e3147"/>
+    <rect x="120" y="174" width="26.3" height="8" rx="4" fill="#3572a5"/>
+    <text x="442" y="183" font-size="13" font-weight="600" text-anchor="end" fill="#a9b1d6">9.06%</text>
+  </g>
+</svg>
