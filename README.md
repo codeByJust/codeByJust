@@ -67,8 +67,8 @@
 <h2>📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=codeByJust&show_icons=true&hide_border=true&border_radius=12&theme=tokyonight" alt="Just's GitHub stats" />
-  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeByJust&hide_border=true&border_radius=12&theme=tokyonight" alt="Most used languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=codeByJust&show_icons=true&hide_border=true&border_radius=12&theme=tokyonight" alt="Just's GitHub stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeByJust&hide_border=true&border_radius=12&theme=tokyonight" alt="Most used languages" />
 </p>
 
 ###
